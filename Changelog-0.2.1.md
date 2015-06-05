@@ -2,4 +2,7 @@
 Released **2015 June 02**
 
 Changelog:
-* TODO
+* Fixes VS2013 support
+* Fixes `FileNotFoundException` when processing crash logs
+* Fixes the null reference exception when unloading a solution.
+* Fixes issue where occasionally we couldn't load a solution
