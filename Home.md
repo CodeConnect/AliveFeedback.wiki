@@ -1,4 +1,4 @@
-## Change log
+## Release history
 
 * [[0.2|Changelog-0.2]] - 2015 June 01
 * [[0.2.1|Changelog-0.2.1]] - 2015 June 02
