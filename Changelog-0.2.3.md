@@ -16,6 +16,7 @@ Changelog:
 * Allows invocation of methods in nested classes
 * Supports switch..case statements
 * Displays correct result for unary expressions
+* Supports tests with parentheses in attributes (e.g. `[Fact()]`)
 * Uses app.config or web.config associated with an assembly
  * Uses correct binding redirects for each assembly, allowing more methods to be invoked
  * Gets access to connection strings
