@@ -18,6 +18,6 @@ Changelog:
 * Displays correct result for unary expressions
 * Supports tests with parentheses in attributes (e.g. `[Fact()]`)
 * Uses app.config or web.config associated with an assembly
- * Uses correct binding redirects for each assembly, allowing more methods to be invoked
- * Gets access to connection strings
+ * Uses correct binding redirects for each assembly. This allows more projects to be supported by Alive, especially ones targeting previous versions of .NET
+ * Gets access to connection strings, which fixes null reference exceptions
 * Reduces footprint of scratch space
