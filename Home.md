@@ -1,10 +1,11 @@
 ## Release history
-
-* [[0.2|Changelog-0.2]] - 2015 June 01
-* [[0.2.1|Changelog-0.2.1]] - 2015 June 02
-* [[0.2.2|Changelog-0.2.2]] - 2015 June 04
-* [[0.2.3|Changelog-0.2.3]] - 2015 June 22
-* [[0.5|Changelog-0.5]] - 2015 July 22
+| Version | Release date |
+|---|---|
+| [[0.2|Changelog-0.2]] _alpha_| 2015 June 01 |
+| [[0.2.1|Changelog-0.2.1]] | 2015 June 02 |
+| [[0.2.2|Changelog-0.2.2]] | 2015 June 04 |
+| [[0.2.3|Changelog-0.2.3]] | 2015 June 22 |
+| [[0.5|Changelog-0.5]] _beta_ | 2015 July 22 |
 
 ## Documentation
 
