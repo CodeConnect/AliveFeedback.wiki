@@ -10,7 +10,9 @@ Changelog:
 * Fixes _NullReferenceException_ when typing
 * Fixes _Specified Visual is already a child of another Visual or the root of a CompositionTarget_ error
 * Use VisualStudioWorkspace when it's available
- * Supports ASP.NET
+ * Supports ASP.NET 5 (Full .Net Version)
+ * Improved performance in Visual Studio 2015
+ * Improved startup time in Visual Studio 2015
 * New UI
  * New UI for the Alive icons
  * New UI for instrumentation of static methods
@@ -22,3 +24,4 @@ Changelog:
 * Better exception handling of events
 * Fixes _InvalidCastException_ when instrumenting a method with null conditional operator `?.`
 * Updates used Roslyn libraries from version RC2 to version 1.0
+ * Fixes PCL Bug: https://github.com/CodeConnect/AliveFeedback/issues/7
