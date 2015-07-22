@@ -7,7 +7,7 @@ Changelog:
 * Fixes inconsistency in method tracking
 * Fixes _BadImageFormatException_ when unit test project has compilation errors
 * Fixes error running test case due to a casting exception
-* Fixes _NullReferenceException _when typing
+* Fixes _NullReferenceException_ when typing
 * Fixes _Specified Visual is already a child of another Visual or the root of a CompositionTarget_ error
 * Use VisualStudioWorkspace when it's available
  * Supports ASP.NET
