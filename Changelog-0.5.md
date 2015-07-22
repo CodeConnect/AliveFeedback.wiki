@@ -20,5 +20,5 @@ Changelog:
 * Keyboard navigation through the new UI
  * Alive accessible via key combo `Ctrl+[`, `Ctrl+[`
 * Better exception handling of events
-* Fixes _InvalidCastException_ when instrumenting a method
+* Fixes _InvalidCastException_ when instrumenting a method with null conditional operator `?.`
 * Updates used Roslyn libraries from version RC2 to version 1.0
