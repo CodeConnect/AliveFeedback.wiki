@@ -21,3 +21,5 @@ Changelog:
  * Uses correct binding redirects for each assembly. This allows more projects to be supported by Alive, especially ones targeting previous versions of .NET
  * Gets access to connection strings, which fixes null reference exceptions
 * Reduces footprint of scratch space
+
+[Download from Visual Studio gallery](https://visualstudiogallery.msdn.microsoft.com/4af8eb1a-c64f-4da8-9bf0-6835cf3e95c8)
