@@ -1,4 +1,4 @@
-#Alive 0.2
+#Alive 0.2 "Alpha"
 Released **2015 June 01**
 
 Changelog:
