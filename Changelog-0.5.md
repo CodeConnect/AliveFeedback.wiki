@@ -25,3 +25,5 @@ Changelog:
 * Fixes _InvalidCastException_ when instrumenting a method with null conditional operator `?.`
 * Updates used Roslyn libraries from version RC2 to version 1.0
  * Fixes PCL Bug: https://github.com/CodeConnect/AliveFeedback/issues/7
+
+[Download from Visual Studio gallery](https://visualstudiogallery.msdn.microsoft.com/4af8eb1a-c64f-4da8-9bf0-6835cf3e95c8)
