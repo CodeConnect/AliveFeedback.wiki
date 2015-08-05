@@ -7,6 +7,7 @@
 | [[0.2.3|Changelog-0.2.3]] | 2015 June 22 |
 | [[0.5|Changelog-0.5]] _beta_ | 2015 July 22 |
 | [[0.5.1|Changelog-0.5.1]] | 2015 July 29 |
+| [[0.5.2|Changelog-0.5.2]] | 2015 August 5 |
 
 ## Documentation
 
