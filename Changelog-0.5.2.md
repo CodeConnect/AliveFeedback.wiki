@@ -1,7 +1,8 @@
 #Alive 0.5.2
-Released **2015 August 5**
+To be released **2015 August 5**
 
 Changelog:
+* ...
 * Fixes exception when build errors don't have a location
 * Fixes Visual Studio crashing when instrumented method is removed
 * Alive icon no longer disappears when method it attached to is removed
