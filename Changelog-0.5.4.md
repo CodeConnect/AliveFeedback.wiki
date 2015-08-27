@@ -7,4 +7,5 @@ Changelog:
 * Shows iterator values in `foreach` loops
 * Reduces delay before displaying the results tooltip, 
 * Allows user to show the results tooltip for an unlimited time
+* Adds support for launching test cases directly
 * **Adds support for Leaping Gorilla framework needed by a customer**
