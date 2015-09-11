@@ -8,6 +8,7 @@ Changelog:
 * Adds support for test cases defined in abstract classes
 * Adds support for test cases adorned with attributes that derive from attributes that indicate test cases
 * Reduces superfluous type names in results
+* Cancelling of auto mapping is snappier
 
 *Also changed since Alive 0.5.3:*
 * Adds support for Leaping Gorilla framework
