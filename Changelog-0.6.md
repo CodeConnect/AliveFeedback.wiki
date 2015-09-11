@@ -16,3 +16,4 @@ Changelog:
 * Reduces delay before displaying the results tooltip, 
 * Allows user to show the results tooltip for an unlimited time
 * Adds support for launching test cases directly
+* Show variable simple names instead of fully qualified name
