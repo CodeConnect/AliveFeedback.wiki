@@ -1,5 +1,5 @@
 # Alive 0.6.2
-Released **2015 September 23**
+Released **2015 September 24**
 
 Changelog:
 * Moves **Autofilter** out of process
