@@ -12,7 +12,7 @@
 | [[0.5.4|Changelog-0.5.4]] | 2015 August 26 |
 | [[0.6|Changelog-0.6]] | 2015 September 10 |
 | [[0.6.1|Changelog-0.6.1]] | 2015 September 16 |
-| [[0.6.2|Changelog-0.6.2]] | 2015 September 23 |
+| [[0.6.2|Changelog-0.6.2]] | 2015 September 24 |
 
 ## Documentation
 
