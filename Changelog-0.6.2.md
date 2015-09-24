@@ -14,3 +14,5 @@ Changelog:
 * Prevents an exception in Alive when `ToString()` in user's code throws an exception
 * Fixes "Unable to clear scratch space" exception (closes [#40](https://github.com/CodeConnect/AliveFeedback/issues/40))
 * Correctly disposes of resources when closing document windows
+
+[Download from Visual Studio gallery](https://visualstudiogallery.msdn.microsoft.com/4af8eb1a-c64f-4da8-9bf0-6835cf3e95c8)
