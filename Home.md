@@ -1,23 +1,23 @@
 ## Release history
 | Version | Release date |
 |---|---|
-| [[0.2|Changelog-0.2]] _alpha_| 2015 June 01 |
-| [[0.2.1|Changelog-0.2.1]] | 2015 June 02 |
-| [[0.2.2|Changelog-0.2.2]] | 2015 June 04 |
-| [[0.2.3|Changelog-0.2.3]] | 2015 June 22 |
-| [[0.5|Changelog-0.5]] _beta_ | 2015 July 22 |
-| [[0.5.1|Changelog-0.5.1]] | 2015 July 29 |
-| [[0.5.2|Changelog-0.5.2]] | 2015 August 5 |
-| [[0.5.3|Changelog-0.5.3]] | 2015 August 12 |
-| [[0.5.4|Changelog-0.5.4]] | 2015 August 26 |
-| [[0.6|Changelog-0.6]] | 2015 September 10 |
-| [[0.6.1|Changelog-0.6.1]] | 2015 September 16 |
-| [[0.6.2|Changelog-0.6.2]] | 2015 September 24 |
-| [[0.6.3|Changelog-0.6.3]] | 2015 September 30 |
-| [[0.6.4|Changelog-0.6.4]] | 2015 October 7 |
-| [[0.6.5|Changelog-0.6.5]] | 2015 October 14 |
-| [[1.0|Changelog-1.0]] ★| 2015 October 27 |
 | [[1.0.1|Changelog-1.0.1]] | 2015 October 28 |
+| [[1.0|Changelog-1.0]] ★| 2015 October 27 |
+| [[0.6.5|Changelog-0.6.5]] | 2015 October 14 |
+| [[0.6.4|Changelog-0.6.4]] | 2015 October 7 
+| [[0.6.3|Changelog-0.6.3]] | 2015 September 30 |
+| [[0.6.2|Changelog-0.6.2]] | 2015 September 24 |
+| [[0.6.1|Changelog-0.6.1]] | 2015 September 16 ||
+| [[0.6|Changelog-0.6]] | 2015 September 10 |
+| [[0.5.4|Changelog-0.5.4]] | 2015 August 26 |
+| [[0.5.3|Changelog-0.5.3]] | 2015 August 12 |
+| [[0.5.2|Changelog-0.5.2]] | 2015 August 5 
+| [[0.5.1|Changelog-0.5.1]] | 2015 July 29 |
+| [[0.5|Changelog-0.5]] _beta_ | 2015 July 22 |
+| [[0.2.3|Changelog-0.2.3]] | 2015 June 22 ||
+| [[0.2.2|Changelog-0.2.2]] | 2015 June 04 |
+| [[0.2.1|Changelog-0.2.1]] | 2015 June 02 |
+| [[0.2|Changelog-0.2]] _alpha_| 2015 June 01 |
 ## Documentation
 
 See [comealive.io/Docs](https://comealive.io/Docs)
