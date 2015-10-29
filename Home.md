@@ -17,6 +17,7 @@
 | [[0.6.4|Changelog-0.6.4]] | 2015 October 7 |
 | [[0.6.5|Changelog-0.6.5]] | 2015 October 14 |
 | [[1.0|Changelog-1.0]] ★| 2015 October 27 |
+| [[1.0.1|Changelog-1.0.1]] | 2015 October 28 |
 ## Documentation
 
 See [comealive.io/Docs](https://comealive.io/Docs)
