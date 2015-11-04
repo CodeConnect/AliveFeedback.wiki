@@ -1,6 +1,7 @@
 ## Release history
 | Version | Release date |
 |---|---|
+| [[1.0.2|Changelog-1.0.2]] | 2015 November 4 |
 | [[1.0.1|Changelog-1.0.1]] | 2015 October 28 |
 | [[1.0|Changelog-1.0]] ★| 2015 October 27 |
 | [[0.6.5|Changelog-0.6.5]] | 2015 October 14 |
