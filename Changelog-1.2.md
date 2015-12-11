@@ -14,6 +14,7 @@ var newObject = new MyObject
   Property2 = 0
 }
 ```
+* Feature: Allows copying of result values
 * Enhancement: Pre-populates the launch window with default params that can be passed into the method
 * Fixes an issue where `Xunit.Extensions.InlineDataAttribute` was not supported
 * Fixes an issue where methods are decorated with attribute that indicates that it's a test method, and this attribute definition is included in multiple projects in the solution
