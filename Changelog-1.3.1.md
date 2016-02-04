@@ -1,5 +1,5 @@
 # Alive 1.3.1
-Released **2015 January 23**
+Released **2016 January 23**
 
 Changelog:
 
