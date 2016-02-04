@@ -1,5 +1,5 @@
 # Alive 1.2.1
-Released **2015 January 10**
+Released **2016 January 10**
 
 Changelog:
 * Performance: doesn't re-create the launch adornment when caret is placed in another method (it's costly and on UI thread)
