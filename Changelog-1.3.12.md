@@ -1,5 +1,5 @@
-# Alive 1.3.11
-Released **2016 February 25**
+# Alive 1.3.12
+Released **2016 March 1**
 
 Changelog:
 
