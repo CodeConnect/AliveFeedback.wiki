@@ -3,7 +3,7 @@ Released **2016 April 6**
 
 Changelog:
 
-* **UX: [#109] (https://github.com/CodeConnect/AliveFeedback/issues/109)Adjustable right-alignment of results**
+* **UX: [#109](https://github.com/CodeConnect/AliveFeedback/issues/109) Adjustable right-alignment of results**
 * UX: When discovering tests, the Launch Control no longer briefly says that solution has no tests.
 * Fix: Alive icon's hit detector overlapped with Code Lens and prevented running tests
 * Fix: Code highlighting was off in `else-if` blocks without `{ block syntax }`
