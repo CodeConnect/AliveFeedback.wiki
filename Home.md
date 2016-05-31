@@ -1,6 +1,7 @@
 ## Release history
 | Version | Release date |
 |---|---|
+| [[1.4.3|Changelog-1.4.3]] | 2016 May 31 |
 | [[1.4.2|Changelog-1.4.2]] | 2016 April 12 |
 | [[1.4.1|Changelog-1.4.1]] | 2016 April 6 |
 | [[1.4|Changelog-1.4]] | 2016 March 23 |
